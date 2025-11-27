@@ -7,10 +7,9 @@
 * Vérification du **BOM** et disposition de chaque composant sur le plan de travail.
 * Nettoyage de la zone de soudure et choix du matériel : fer réglé entre **320–350 °C** 
 
-
 et penser regulierement a nettoyer le fer !! pour enlever l'oxydation!
 
-### 🔩 1.Soudure THT (Through-Hole Technology)
+### 1.Soudure THT (Through-Hole Technology)
 
 Realisation des soudures avec un fer a souder avec une temperature pour souder autour de 320 °C,  dans les faits 1 des fers que j'ai teste avait besoin d'etre plus haut.
 Avec un fil d'etain d'un 1mm.
@@ -47,11 +46,11 @@ Dans ce cas la tout se passe du meme cote, pas de soudure traversante. Tout est 
 
 J'ai globalement eu du mal a avoir de belles soudures
 
-**Problème :** pad, eteint difficile a chauffer
+**Problème :** pad, etain difficile a chauffer
 **Solution :** au debut je ne restais pas assez lontgtemps=> laisser le fer en place plus longtemps avant de souder
 
 **Problème :** des ponts apparaissaient lors de la soudure de l' ATmega!
-**Solution :** ajout généreux de flux + tresse à dessouder → les pins se finalement dégagées 
+**Solution :** ajout généreux de flux + tresse à dessouder → les pins se sont finalement dégagées 
 
 **Problème :** sur les pins de mon ATmega j'avais mis l'etain assez haut mais l'etain etait surle pin mais pas vraiment sur le pad. 
 **Solution :** ajout généreux de flux + un mouvement de haut en basavec mon fer pour corriger les soudures
